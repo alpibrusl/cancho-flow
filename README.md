@@ -20,7 +20,7 @@ $ flow-records check --root . records 805f9bb8…
 
 ```sh
 git clone https://github.com/alpibrusl/cancho                     # the compiler, at the commit cancho.toml names
-(cd ../cancho && git checkout 51524d206283a5fec6e15e26a1b8d2825971e08a && sh scripts/build-standalone.sh --out target/release --rev 51524d206283a5fec6e15e26a1b8d2825971e08a)   # the compiler written in cancho, from the committed seed: clang, no Rust
+(cd ../cancho && git checkout 431f76288e9bbcfa361f608e1355b55b2de25523 && sh scripts/build-standalone.sh --out target/release --rev 431f76288e9bbcfa361f608e1355b55b2de25523)   # the compiler written in cancho, from the committed seed: clang, no Rust
 export CANCHO=$PWD/../cancho/target/release/cancho PATH=$PWD/../cancho/target/release:$PATH
 cancho install                                                    # fetches the pinned cancho-tools contract into build/deps
 python3 scripts/flow_build.py --programs /opt/agent/programs --out build/flow-agent --bin flow
